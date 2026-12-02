@@ -187,7 +187,7 @@ class ArvoreAVL:
         return no_atual
 
 
-numeros = [7, 80, 17, 99, 45, 53, 12]
+numeros = [7, 80, 17]
 
 arvore = ArvoreAVL()
 
@@ -199,16 +199,7 @@ print("Lista original:\n", numeros)
 print("\nLista árvore AVL: ")
 arvore.percorrer_em_ordem(arvore.raiz)
 
-arvore.remover_no(17)
+arvore.remover_no(80)
 
-print("\nLista árvore AVL após remover 17: ")
-arvore.percorrer_em_ordem(arvore.raiz)
-
-arvore.remover_no(53)
-
-print("\nLista árvore AVL após remover 53: ")
-arvore.percorrer_em_ordem(arvore.raiz)
-
-arvore.adicionar_no(10)
-print("\nLista árvore AVL após adicionar 10: ")
+print("\nLista árvore AVL após remover 80: ")
 arvore.percorrer_em_ordem(arvore.raiz)
